@@ -8,6 +8,8 @@ Estes requisitos serviram como base estrutural para todo o desenvolvimento do si
 
 🔗 Documentação Relacionada
 
+🎯 Requisitos Funcionais
+
 🎯 Épicos e User Stories
 
 ✅ Critérios de Aceite
