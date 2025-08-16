@@ -18,3 +18,5 @@ Welcome to the portifolio-pessoal-sistemas-estudos wiki!
 
 🧪 Plano de Testes
 
+🎯 Requistos Não Funcionais
+
