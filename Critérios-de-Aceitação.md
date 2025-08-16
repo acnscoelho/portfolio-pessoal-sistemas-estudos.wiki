@@ -1,5 +1,3 @@
-### Critérios de Aceitação:
-
 **US01 - Adicionar Matéria**
 
 ✅ Deve permitir inserir nome da matéria
