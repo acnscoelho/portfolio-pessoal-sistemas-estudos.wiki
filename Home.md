@@ -1,4 +1,4 @@
-Welcome to the portifolio-pessoal-sistemas-estudos wiki!
+Welcome to the portfolio-pessoal-sistemas-estudos wiki!
 
 📝 Contexto e Origem
 
