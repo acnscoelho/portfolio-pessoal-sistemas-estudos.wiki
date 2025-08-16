@@ -16,7 +16,6 @@ Welcome to the portifolio-pessoal-sistemas-estudos wiki!
 
 ✅ Critérios de Aceite
 
-🧪 Plano de Testes
-
 🎯 Requistos Não Funcionais
 
+🧪 Plano de Testes
