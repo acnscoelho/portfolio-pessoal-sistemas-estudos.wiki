@@ -17,5 +17,3 @@ Welcome to the portfolio-pessoal-sistemas-estudos wiki!
 ✅ Critérios de Aceite
 
 🎯 Requistos Não Funcionais
-
-🧪 Plano de Testes
