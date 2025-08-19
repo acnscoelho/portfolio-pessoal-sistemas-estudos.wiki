@@ -3,7 +3,7 @@
 ---
 
 <p align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/4140/4140047.png" alt="Logo Sistema de Controle de Estudos - Estudante Mulher" width="80" /><br>
+  <img src="👩‍💻" alt="Logo Sistema de Controle de Estudos - Estudante Mulher" width="80" /><br>
   <b>Sistema de Controle de Estudos</b>
 </p>
 
