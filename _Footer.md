@@ -1,7 +1,7 @@
----
 
-<p align="center" style="font-size:2.5em">
-  <span style="font-size:3em;">👩‍💻</span><br>
+
+<p align="center">
+  <img src="https://cdn-icons-png.flaticon.com/512/4140/4140047.png" alt="Logo Sistema de Controle de Estudos - Estudante Mulher" width="60" /><br>
   <b>Sistema de Controle de Estudos</b>
 </p>
 
